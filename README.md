@@ -1,16 +1,90 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🧮 Calculadora de IMC (ReactJS)
 
-Currently, two official plugins are available:
+Este projeto é uma calculadora de **IMC (Índice de Massa Corporal)** desenvolvida em **ReactJS**.  
+O usuário informa sua **altura** e **peso**, e o sistema retorna o valor do IMC junto com a classificação de acordo com a tabela da OMS.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Tecnologias utilizadas
+- [ReactJS](https://react.dev/)
+- [CSS Modules](https://github.com/css-modules/css-modules) para estilização
+- [react-number-format](https://www.npmjs.com/package/react-number-format) para máscara de inputs
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Estrutura do projeto
+```
+src/
+ ├── App.jsx
+ ├── App.css
+ ├── components/
+ │    ├── FormImc.jsx
+ │    ├── FormImc.module.css
+ │    ├── ResultadoIMC.jsx
+ │    ├── ResultadoIMC.module.css
+ │    ├── TabelaIMC.jsx
+ │    └── TabelaIMC.module.css
+```
+
+---
+
+## ⚙️ Instalação e execução
+
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com/seu-usuario/calculadora-imc.git
+   ```
+
+2. Acesse a pasta do projeto:
+   ```bash
+   cd calculadora-imc
+   ```
+
+3. Instale as dependências:
+   ```bash
+   npm install
+   ```
+   ou
+   ```bash
+   yarn install
+   ```
+
+4. Execute o projeto:
+   ```bash
+   npm start
+   ```
+   ou
+   ```bash
+   yarn start
+   ```
+
+---
+
+## 🧾 Funcionalidades
+- Entrada de altura e peso com máscara de input (aceita vírgula ou ponto).
+- Cálculo automático do IMC.
+- Exibição da classificação conforme tabela da OMS.
+- Interface estilizada com **CSS Modules**.
+
+---
+
+## 📊 Tabela de classificação
+| IMC              | Classificação        |
+|------------------|----------------------|
+| Menor que 18.5   | Abaixo do peso       |
+| 18.5 - 24.9      | Peso normal          |
+| 25 - 29.9        | Sobrepeso            |
+| 30 - 34.9        | Obesidade grau I     |
+| 35 - 39.9        | Obesidade grau II    |
+| Maior ou igual a 40 | Obesidade grau III |
+
+---
+
+## 📸 Preview
+![calculadoraimc](./public/demo.png)
+
+---
+
+## 📌 Autor
+Desenvolvido por **Willians** ✨  
