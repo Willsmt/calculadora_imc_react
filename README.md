@@ -82,7 +82,7 @@ src/
 ---
 
 ## 📸 Preview
-
+![calculadoraimc](./public/demo.png)
 
 ---
 
